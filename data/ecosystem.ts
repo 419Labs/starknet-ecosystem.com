@@ -6143,4 +6143,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "5f400438-8e13-4ae6-9547-ee7295115d6d",
+    name: "Nullpools",
+    shortName: "Nullpools",
+    description:
+      "Privacy pools for any compatible token pair. Powered by Starknet shielded accounts, EVM and Solana connectivity, programmable execution, community liquidity, and cross-source routing.",
+    tags: ["defi", "privacy"],
+    image: "nullpools.png",
+    network: {
+      website: "https://nullpools.com",
+      github: "https://github.com/nullpoolscom/nullpools-web",
+      twitter: "https://x.com/nullpoolsdotcom",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: false,
+    isTestnetLive: false,
+  },
 ];
