@@ -6143,4 +6143,24 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "8afe16f3-d16c-49d8-a0eb-6aa0a81b42bd",
+    name: "Qubyt",
+    shortName: "Qubyt",
+    description:
+      "Token launchpad built on Ekubo. Launch a token in one transaction: its own STRK-paired Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
+    tags: ["defi"],
+    image: "qubyt.png",
+    network: {
+      website: "https://qubyt.fun",
+      github: "",
+      twitter: "https://x.com/qubytfun",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+
+    isLive: false,
+    isTestnetLive: false,
+  },
 ];
