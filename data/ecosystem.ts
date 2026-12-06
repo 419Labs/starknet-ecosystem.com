@@ -6148,7 +6148,7 @@ export const allProjects: Array<Project> = [
     name: "Qubyt",
     shortName: "Qubyt",
     description:
-      "Token launchpad built on Ekubo. Launch a token in one transaction: its own STRK-paired Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
+      "Token launchpad built on Ekubo. Launch a token in one transaction: its own Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
     tags: ["defi"],
     image: "qubyt.png",
     network: {
@@ -6160,7 +6160,7 @@ export const allProjects: Array<Project> = [
       telegram: "",
     },
 
-    isLive: false,
+    isLive: true,
     isTestnetLive: false,
   },
 ];
