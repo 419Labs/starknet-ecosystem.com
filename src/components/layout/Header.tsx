@@ -165,6 +165,54 @@ function StrkPriceTicker() {
   );
 }
 
+// Announced on 2026-12-03 as "public testnet within 45 days" (no exact date yet).
+// Update this when an official date is published.
+const STARKNET_L1_TESTNET_DATE = new Date("2027-01-17T00:00:00Z");
+const STARKNET_L1_URL = "https://l1.starknet.io";
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+function getDaysToL1Testnet() {
+  return Math.ceil((STARKNET_L1_TESTNET_DATE.getTime() - Date.now()) / DAY_MS);
+}
+
+// Countdown to the Starknet L1 testnet. Computed on the client only,
+// so the statically generated page never shows a stale number.
+function L1CountdownText() {
+  const { t } = useTranslate();
+  const [daysLeft, setDaysLeft] = useState<number | null>(null);
+
+  useEffect(() => {
+    setDaysLeft(getDaysToL1Testnet());
+    const interval = setInterval(() => setDaysLeft(getDaysToL1Testnet()), 60 * 60 * 1000);
+    return () => clearInterval(interval);
+  }, []);
+
+  if (daysLeft !== null && daysLeft <= 0) {
+    return <>{t.header?.l1_soon || "Starknet L1 testnet is coming."}</>;
+  }
+
+  const template =
+    daysLeft === 1
+      ? t.header?.l1_countdown_one || "{days} day to Starknet L1 testnet."
+      : t.header?.l1_countdown || "{days} days to Starknet L1 testnet.";
+  const [before, after] = template.split("{days}");
+
+  return (
+    <>
+      {before}
+      <Text
+        as="span"
+        color="accent.500"
+        fontWeight="500"
+        fontFamily="var(--font-geist-pixel-square)"
+      >
+        {daysLeft ?? "--"}
+      </Text>
+      {after}
+    </>
+  );
+}
+
 const LOCALE_LABELS: Record<string, string> = {
   en: "EN",
   es: "ES",
@@ -222,10 +270,10 @@ function Header() {
       zIndex={1000}
       transition="all 0.3s ease"
     >
-      {/* strkBTC Announcement Bar */}
+      {/* Starknet L1 Announcement Bar */}
       {isHomepage && (
         <ChakraLink
-          href="https://strkbtc.starknet.io/"
+          href={STARKNET_L1_URL}
           isExternal
           _hover={{ textDecoration: "none" }}
           display="block"
@@ -281,13 +329,14 @@ function Header() {
               fontWeight="400"
               letterSpacing="-0.01em"
             >
-              Bitcoin just got privacy.{" "}
+              <L1CountdownText />{" "}
               <Text
                 as="span"
                 fontWeight="600"
                 color="white"
+                display={{ base: "none", md: "inline" }}
               >
-                Discover strkBTC
+                {t.header?.l1_cta || "Discover Starknet L1"}
               </Text>
             </Text>
             <Icon
