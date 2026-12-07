@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "b50716ed-2adc-49b0-971a-e9bff1364d91",
+    name: "POPULAR",
+    shortName: "POPULAR",
+    description:
+      "POPULAR is a memecoin launchpad on Starknet. Anyone launches a coin on a bonding curve priced in STRK, ETH, USDC or BTC; at graduation its liquidity moves to Ekubo. Trade any Starknet coin from one page, with live charts, holders and alerts.",
+    tags: ["defi", "tools"],
+    image: "popular.png",
+    network: {
+      website: "https://popularfi.xyz/starknet",
+      github: "",
+      twitter: "https://x.com/popular_sui",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/popular_sui_chat",
+    },
+    isLive: true,
+    isTestnetLive: true,
+  },
 ];
