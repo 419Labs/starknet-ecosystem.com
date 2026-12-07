@@ -33,8 +33,6 @@ afterEach(() => {
 
 const project = (name: string) => ({
   ...allProjects.find((item) => item.name === name)!,
-  // API filename may differ from the bundled asset.
-  image: "stale-api-filename.png",
   network: { twitterImage: `https://pbs.twimg.com/${name}.png` },
 });
 const render = (name: string) => act(() => {
