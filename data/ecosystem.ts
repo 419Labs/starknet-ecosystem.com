@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "7021858f-de56-4614-aa9f-81f4fb259930",
+    name: "QubitFun",
+    shortName: "QubitFun",
+    description:
+      "Token launchpad on Starknet built on Ekubo. Launch a token in one transaction against STRK, ETH, strkBTC, ZEC or EKUBO: it trades in its own Ekubo pool from the first block, and once its starting range sells out it is Sealed, with the raised funds and reserve turned into full-range liquidity locked for good. The creator picks a 1–5% pool fee and earns 70% of it, to their wallet or as hourly payouts to holders, and the token-side fee is burned.",
+    tags: ["launchpad", "defi", "social"],
+    image: "qubitfun.png",
+    network: {
+      website: "https://qubitfun.xyz",
+      github: "",
+      twitter: "https://x.com/qubitfun",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
