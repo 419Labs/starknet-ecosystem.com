@@ -193,8 +193,8 @@ function L1CountdownText() {
 
   const template =
     daysLeft === 1
-      ? t.header?.l1_countdown_one || "{days} day to Starknet L1 testnet."
-      : t.header?.l1_countdown || "{days} days to Starknet L1 testnet.";
+      ? t.header?.l1_countdown_one || "Starknet L1 testnet within {days} day."
+      : t.header?.l1_countdown || "Starknet L1 testnet within {days} days.";
   const [before, after] = template.split("{days}");
 
   return (
@@ -202,8 +202,7 @@ function L1CountdownText() {
       {before}
       <Text
         as="span"
-        color="accent.500"
-        fontWeight="500"
+        fontWeight="600"
         fontFamily="var(--font-geist-pixel-square)"
       >
         {daysLeft ?? "--"}
