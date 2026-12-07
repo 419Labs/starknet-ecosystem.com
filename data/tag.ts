@@ -181,6 +181,11 @@ export const allEcosystemTags: Tag[] = [
     icon: "road",
   },
   {
+    value: "launchpad",
+    label: "Launchpad",
+    icon: "rocket",
+  },
+  {
     value: "mobile",
     label: "Mobile",
     icon: "mobile-screen-button",
