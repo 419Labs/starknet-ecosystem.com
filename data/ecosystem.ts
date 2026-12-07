@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "bd3669d4-b7ff-4142-8394-9f6619933e90",
+    name: "Privacy Printer",
+    shortName: "Privacy Printer",
+    description:
+      "Privacy Printer is a Starknet trading terminal and token launchpad. Swap tokens with all trades routed through Ekubo, bridge in from other chains with NEAR Intents, discover and launch new tokens, and earn with referrals.",
+    tags: ["defi", "tools"],
+    image: "privacyprinter.png",
+    network: {
+      website: "https://privacyprinter.fun",
+      github: "",
+      twitter: "https://x.com/privacyprinter",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/privacyprinter",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
