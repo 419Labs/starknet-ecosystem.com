@@ -38,7 +38,7 @@
     "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "1.2.0",
     "dayjs": "1.11.19",
-    "framer-motion": "^12.23.25",
+    "framer-motion": "^15.0.0",
     "geist": "^1.7.0",
     "jest-environment-jsdom": "30.2.0",
     "next": "16.1.6",
