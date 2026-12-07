@@ -6540,7 +6540,7 @@ export const allProjects: Array<Project> = [
     network: {
       website: "https://popularfi.xyz/starknet",
       github: "",
-      twitter: "https://x.com/popular_sui",
+      twitter: "https://x.com/popularfi_xyz",
       medium: "",
       discord: "",
       telegram: "https://t.me/popular_sui_chat",
