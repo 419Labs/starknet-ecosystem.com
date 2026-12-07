@@ -32,6 +32,25 @@ export interface ProjectItf extends Project {
 
 export const allProjects: Array<Project> = [
   {
+    id: "1e8e44f6-1cea-4686-bcde-1fd86f8a2eb0",
+    name: "Medialane",
+    shortName: "Medialane",
+    description:
+      "Creator launchpad and IP marketplace on Starknet. Tokenize intellectual property as programmable assets, launch collections, editions, tickets and memberships, and trade them with licensing terms enforced on chain.",
+    tags: ["nft"],
+    image: "medialane.png",
+    network: {
+      website: "https://starknet.medialane.io",
+      github: "https://github.com/medialane-io/medialane-starknet",
+      twitter: "https://x.com/medialane_io",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/integrityweb",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
     id: "dcaeb5bb-2fcd-4ec0-af01-e0d83704cd77",
     name: "strkBTC",
     shortName: "strkBTC",
@@ -6125,6 +6144,84 @@ export const allProjects: Array<Project> = [
     isTestnetLive: false,
   },
   {
+    id: "8afe16f3-d16c-49d8-a0eb-6aa0a81b42bd",
+    name: "Qubyt",
+    shortName: "Qubyt",
+    description:
+      "Token launchpad built on Ekubo. Launch a token in one transaction: its own Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
+    tags: ["defi"],
+    image: "qubyt.png",
+    network: {
+      website: "https://qubyt.fun",
+      github: "",
+      twitter: "https://x.com/qubytfun",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
+    id: "d54e79e5-1564-4d27-badb-e1050f24084e",
+    name: "Gaffer",
+    shortName: "Gaffer",
+    description:
+      "Fantasy football leagues with friends and USDC prize pools, for the Premier League and Champions League. Each league sets its own rules and prize split; entry fees lock on Starknet until the league ends and winners are paid automatically.",
+    tags: ["gamefi", "social"],
+    image: "gaffer.png",
+    network: {
+      website: "https://playgaffer.xyz",
+      github: "",
+      twitter: "https://x.com/Play_Gaffer",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/playgaffer",
+    },
+
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
+    id: "f38bb7d2-f4a6-46d5-bb4f-d92174515b3c",
+    name: "Launchy",
+    shortName: "Launchy",
+    description:
+      "Launch and trade tokens on Starknet with Ekubo liquidity pools, locked initial liquidity, and creator fee sharing.",
+    tags: ["defi"],
+    image: "launchy.png",
+    network: {
+      website: "https://starklaunchy.fun/",
+      github: "",
+      twitter: "https://x.com/StarkLaunchy",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
+    id: "092cee10-c4cc-43da-98db-ec6823ae3b1b",
+    name: "Protofire",
+    shortName: "Protofire",
+    description:
+      "Protofire is a blockchain development firm delivering infrastructure, developer tooling, and smart contract engineering across 60+ networks. On Starknet, it builds and audits Cairo smart contracts and provides node and RPC infrastructure for teams shipping on ZK-STARKs.",
+    tags: ["infrastructure", "tools"],
+    image: "protofire.png",
+    network: {
+      website: "https://protofire.io",
+      github: "https://github.com/protofire",
+      twitter: "https://x.com/protofire",
+      medium: "https://medium.com/protofire-blog",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
     id: "e4b20680-1b04-408d-b12d-5dea04b6a539",
     name: "AEON",
     shortName: "AEON",
@@ -6282,26 +6379,6 @@ export const allProjects: Array<Project> = [
       website: "https://stargate.finance/",
       github: "",
       twitter: "https://x.com/StargateFinance",
-      medium: "",
-      discord: "",
-      telegram: ""
-    },
-    isLive: true,
-    isTestnetLive: false
-  },
-  {
-    id: "05b7ff4d-fea5-4b41-add9-142de3a3224f",
-    name: "Gaffer",
-    shortName: "Gaffer",
-    description: "A skill-based sports game with USDC prize pools and automated settlement on Starknet.",
-    tags: [
-      "gamefi"
-    ],
-    image: "gaffer.png",
-    network: {
-      website: "https://playgaffer.xyz/",
-      github: "",
-      twitter: "https://x.com/Play_Gaffer",
       medium: "",
       discord: "",
       telegram: ""
