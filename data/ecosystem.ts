@@ -6510,4 +6510,23 @@ export const allProjects: Array<Project> = [
     isLive: false,
     isTestnetLive: false
   },
+  {
+    id: "babd420f-06ab-45e2-a055-52837f11f983",
+    name: "Dexly",
+    shortName: "Dexly",
+    description:
+      "Dexly is a Starknet screener and trading app. See new launches, whales and snipers the second they trade, buy any Starknet coin from a wallet Dexly creates at login, and follow traders' public callouts and portfolios.",
+    tags: ["defi", "tools", "social"],
+    image: "dexly.png",
+    network: {
+      website: "https://www.dexly.fun",
+      github: "",
+      twitter: "https://x.com/dexly_fun",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
