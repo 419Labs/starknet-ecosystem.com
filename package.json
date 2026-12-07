@@ -30,12 +30,12 @@
     "@emotion/react": "11.14.0",
     "@emotion/server": "11.11.0",
     "@emotion/styled": "11.14.0",
-    "@fortawesome/fontawesome-svg-core": "7.1.0",
-    "@fortawesome/free-brands-svg-icons": "^7.1.0",
-    "@fortawesome/free-solid-svg-icons": "^7.1.0",
+    "@fortawesome/fontawesome-svg-core": "7.3.1",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "3.1.1",
     "@types/react-dom": "18.3.1",
-    "@vercel/analytics": "1.5.0",
+    "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "1.2.0",
     "dayjs": "1.11.19",
     "framer-motion": "^12.23.25",
@@ -45,10 +45,10 @@
     "nprogress": "^0.2.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "swr": "^2.4.0"
+    "swr": "^2.4.1"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.0.7",
+    "@next/eslint-plugin-next": "^16.2.2",
     "@tailwindcss/postcss": "^4.1.18",
     "@types/node": "24.10.1",
     "@types/nprogress": "^0.2.3",
@@ -60,7 +60,7 @@
     "jest": "30.2.0",
     "knip": "^5.83.1",
     "next-sitemap": "^4.2.3",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.8",
     "tailwindcss": "^4.1.18",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.48.1"
