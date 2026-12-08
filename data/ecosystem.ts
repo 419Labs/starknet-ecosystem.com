@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "9d449c37-47dd-4862-a66a-b3fed4395b10",
+    name: "Tator",
+    shortName: "Tator",
+    description:
+      "Tator is a trading assistant you talk to. Type what you want, like \"buy $20 of STRK\", and it finds the route and makes the trade on Starknet and 29 other chains from one account. Send to a handle, email or phone, and move funds in and out of Starknet. On web, iOS, Android, Telegram, WhatsApp and X.",
+    tags: ["defi", "wallet", "mobile"],
+    image: "tator.png",
+    network: {
+      website: "https://tator.quickintel.io/chains/starknet",
+      github: "",
+      twitter: "https://x.com/tator_trader",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/tatortrader_bot",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
