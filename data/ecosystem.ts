@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "78070e8b-b2d3-4402-bda1-91241e5faa31",
+    name: "Pavilion Market",
+    shortName: "Pavilion",
+    description:
+      "Pavilion Market is an NFT marketplace and launchpad on Starknet. Buy, sell and make offers on Starknet NFTs, or launch your own collection.",
+    tags: ["nft"],
+    image: "pavilion-market.png",
+    network: {
+      website: "https://pavilionmarket.xyz",
+      github: "https://github.com/pavilionmarket",
+      twitter: "https://x.com/PavilionMplace",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
