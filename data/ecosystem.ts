@@ -6529,4 +6529,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "6d7063d5-c962-4aec-8d95-068a9a89d215",
+    name: "Strike",
+    shortName: "Strike",
+    description:
+      "Strike is a DEX and launchpad on Starknet, built on Ekubo. Swap any token, provide liquidity, and launch a coin in one transaction with locked liquidity and a tax the creator can share between themselves, holders and the pool.",
+    tags: ["defi"],
+    image: "strike.png",
+    network: {
+      website: "https://strikedex.fun",
+      github: "",
+      twitter: "https://x.com/StrikeDex_",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
