@@ -6157,7 +6157,7 @@ export const allProjects: Array<Project> = [
       twitter: "https://x.com/qubytfun",
       medium: "",
       discord: "",
-      telegram: "",
+      telegram: "https://t.me/qubytfun",
     },
 
     isLive: true,
