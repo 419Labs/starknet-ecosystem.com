@@ -6605,4 +6605,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "1b6411c7-4d58-4e75-a8e1-6d62a8a95fea",
+    name: "STARKPad",
+    shortName: "STARKPad",
+    description:
+      "Token launchpad on Starknet. Launch a token in one transaction on a bonding curve that graduates into a full-range Ekubo pool with liquidity locked forever, trade at the best price across Starknet venues, and bridge in from other chains.",
+    tags: ["defi"],
+    image: "starkpad.png",
+    network: {
+      website: "https://starkpad.fun",
+      github: "",
+      twitter: "https://x.com/STARKPad_STRK",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/STARKPad_strknet",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
