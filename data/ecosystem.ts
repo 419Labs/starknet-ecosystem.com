@@ -6567,4 +6567,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "896238ce-259a-4d75-a298-a03e3214df09",
+    name: "StarkQuanta",
+    shortName: "StarkQuanta",
+    description:
+      "StarkQuanta is a permissionless NFT launchpad on Starknet. Launch ERC-721 collections with no code, mint with STRK, and creators get paid in the same transaction.",
+    tags: ["nft", "tools"],
+    image: "starkquanta.png",
+    network: {
+      website: "https://starkquanta.com",
+      github: "https://github.com/binharold/strknftlaunch",
+      twitter: "https://x.com/StarknetQuanta",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
