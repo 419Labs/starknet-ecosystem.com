@@ -6624,4 +6624,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "54441409-d7b8-425e-9848-c1062326fb51",
+    name: "QPad",
+    shortName: "QPad",
+    description:
+      "Token launchpad on Starknet. Each launch gets its own Ekubo pool with the whole supply locked as liquidity, trading fees can be shared with holders, and part of every trade is locked in a public burn vault.",
+    tags: ["defi"],
+    image: "qpad.png",
+    network: {
+      website: "https://qlaunchpad.com",
+      github: "",
+      twitter: "https://x.com/qpadstarknet",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
