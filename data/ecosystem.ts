@@ -6643,4 +6643,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "e568dbe7-92df-41dd-aaa8-417500274e32",
+    name: "CoinStats",
+    shortName: "CoinStats",
+    description:
+      "Crypto portfolio tracker and REST API with crypto prices and market data, plus balances and transaction history for Starknet wallets.",
+    tags: ["tools"],
+    image: "coinstats.png",
+    network: {
+      website: "https://coinstats.app",
+      github: "https://github.com/CoinStatsHQ",
+      twitter: "https://x.com/coinstats",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/coinstats_news",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
