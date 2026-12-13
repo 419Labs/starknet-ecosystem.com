@@ -6681,4 +6681,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "96a8a76d-5cef-4437-a79d-94466396a994",
+    name: "Outis",
+    shortName: "Outis",
+    description:
+      "A self-custodial, privacy-focused Starknet wallet. Next to your public balance it keeps a private one in Starknet's privacy pool, so you can pay, get paid and use DeFi without it going on the public record.",
+    tags: ["wallet", "privacy"],
+    image: "outis.png",
+    network: {
+      website: "https://outis.xyz",
+      github: "https://github.com/outis-wallet",
+      twitter: "https://x.com/outis_wallet",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: true,
+  },
 ];
