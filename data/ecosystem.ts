@@ -6164,6 +6164,25 @@ export const allProjects: Array<Project> = [
     isTestnetLive: false,
   },
   {
+    id: "4490079c-1b32-47f4-aae4-2eac519f60f9",
+    name: "Qubyt DEX",
+    shortName: "Qubyt DEX",
+    description:
+      "Qubyt's own DEX. Every coin launched on it gets its own x*y=k pool against STRK with liquidity locked from the launch transaction, plus Uniswap V2-style pairs with 0.01-1% fees.",
+    tags: ["defi"],
+    image: "qubyt-dex.png",
+    network: {
+      website: "https://dex.qubyt.fun",
+      github: "https://github.com/Qubytfun/qubyt-contracts",
+      twitter: "https://x.com/qubytfun",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/qubytfun",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
     id: "d54e79e5-1564-4d27-badb-e1050f24084e",
     name: "Gaffer",
     shortName: "Gaffer",
