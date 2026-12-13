@@ -6657,7 +6657,7 @@ export const allProjects: Array<Project> = [
       twitter: "https://x.com/popularfi_xyz",
       medium: "",
       discord: "",
-      telegram: "https://t.me/popular_sui_chat",
+      telegram: "",
     },
     isLive: true,
     isTestnetLive: false,
