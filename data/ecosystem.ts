@@ -6743,13 +6743,14 @@ export const allProjects: Array<Project> = [
     name: "ETP",
     shortName: "ETP",
     description:
-      "ETP (Every Trade Pays) is a social trading platform and memecoin launchpad on Starknet. Every trade appears in a public feed as a post, with how it has gone since. Follow traders, get an alert when they buy, reply to their trades, and buy the same coin in one tap, which pays the trader who posted it. Coins launch on a bonding curve against STRK, every trade pays a fee in STRK shared between the coin's holders and its creator, and at graduation the liquidity moves to a locked Ekubo position.",
-    tags: ["social", "launchpad", "defi"],
+      "ETP (Every Trade Pays) is a social trading platform on Starknet. Every trade appears in a public feed as a post, with how it has gone since. Follow traders, get an alert when they buy, reply to their trades, and buy the same coin in one tap, which pays the trader who posted it.",
+    tags: ["social", "defi"],
     image: "etp.png",
     network: {
       website: "https://etpay.fun",
       github: "",
       twitter: "https://x.com/everytradepays",
+      twitterBanner: "/logos/etp-banner.jpg",
       medium: "",
       discord: "",
       telegram: "",
