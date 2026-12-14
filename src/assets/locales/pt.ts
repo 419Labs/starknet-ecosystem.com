@@ -66,6 +66,7 @@ const ptTranslate: TranslateState = {
     gamefi: "Gaming",
     governance: "Governança",
     infrastructure: "infraestrutura",
+    launchpad: "Launchpad",
     mobile: "Mobile",
     nft: "NFT",
     cefi: "CeFi",

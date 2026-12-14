@@ -68,6 +68,7 @@ const trTranslate: TranslateState = {
     gamefi: "Gaming",
     governance: "Yönetişim",
     infrastructure: "Altyapı",
+    launchpad: "Launchpad",
     mobile: "Mobile",
     nft: "NFT",
     cefi: "CeFi",

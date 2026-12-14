@@ -67,6 +67,7 @@ const zhCNTranslation: TranslateState = {
     gamefi: "Gaming",
     governance: "治理",
     infrastructure: "基础设施",
+    launchpad: "发射台",
     mobile: "Mobile",
     nft: "NFT",
     cefi: "CeFi",
