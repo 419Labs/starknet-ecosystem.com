@@ -6148,37 +6148,18 @@ export const allProjects: Array<Project> = [
     name: "Qubyt",
     shortName: "Qubyt",
     description:
-      "Token launchpad built on Ekubo. Launch a token in one transaction: its own Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
+      "Token launchpad and DEX on Starknet. Launch a token in one transaction on Qubyt DEX or Ekubo: its own pool with liquidity locked from the first block, tradeable right away. Qubyt DEX also runs Uniswap V2-style pairs with 0.01-1% fees.",
     tags: ["defi"],
     image: "qubyt.png",
     network: {
       website: "https://qubyt.fun",
-      github: "",
-      twitter: "https://x.com/qubytfun",
-      medium: "",
-      discord: "",
-      telegram: "https://t.me/qubytfun",
-    },
-
-    isLive: true,
-    isTestnetLive: false,
-  },
-  {
-    id: "4490079c-1b32-47f4-aae4-2eac519f60f9",
-    name: "Qubyt DEX",
-    shortName: "Qubyt DEX",
-    description:
-      "Qubyt's own DEX. Every coin launched on it gets its own x*y=k pool against STRK with liquidity locked from the launch transaction, plus Uniswap V2-style pairs with 0.01-1% fees.",
-    tags: ["defi"],
-    image: "qubyt-dex.png",
-    network: {
-      website: "https://dex.qubyt.fun",
       github: "https://github.com/Qubytfun/qubyt-contracts",
       twitter: "https://x.com/qubytfun",
       medium: "",
       discord: "",
       telegram: "https://t.me/qubytfun",
     },
+
     isLive: true,
     isTestnetLive: false,
   },
