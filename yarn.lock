@@ -3759,10 +3759,10 @@ functions-have-names@^1.2.3:
   resolved "https://registry.npmjs.org/functions-have-names/-/functions-have-names-1.2.3.tgz"
   integrity sha512-xckBUXyTIqT97tq2x2AMb+g163b5JFysYk0x4qxNFwbfQkmNZoiRHb6sPzI9/QV33WeuvVYBUIiD4NzNIyqaRQ==
 
-geist@^1.7.0:
-  version "1.7.0"
-  resolved "https://registry.npmjs.org/geist/-/geist-1.7.0.tgz"
-  integrity sha512-ZaoiZwkSf0DwwB1ncdLKp+ggAldqxl5L1+SXaNIBGkPAqcu+xjVJLxlf3/S8vLt9UHx1xu5fz3lbzKCj5iOVdQ==
+geist@^1.10.0:
+  version "1.10.0"
+  resolved "https://registry.yarnpkg.com/geist/-/geist-1.10.0.tgz#0c3158f93fc8fae310ac4339dd9b608028481d58"
+  integrity sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==
 
 gensync@^1.0.0-beta.2:
   version "1.0.0-beta.2"
