@@ -6149,7 +6149,7 @@ export const allProjects: Array<Project> = [
     shortName: "Qubyt",
     description:
       "Token launchpad built on Ekubo. Launch a token in one transaction: its own Ekubo pool, 100% of supply as liquidity locked forever, tradeable from the first block.",
-    tags: ["defi"],
+    tags: ["launchpad", "defi"],
     image: "qubyt.png",
     network: {
       website: "https://qubyt.fun",
@@ -6573,7 +6573,7 @@ export const allProjects: Array<Project> = [
     shortName: "StarkQuanta",
     description:
       "StarkQuanta is a permissionless NFT launchpad on Starknet. Launch ERC-721 collections with no code, mint with STRK, and creators get paid in the same transaction.",
-    tags: ["nft", "tools"],
+    tags: ["launchpad", "nft", "tools"],
     image: "starkquanta.png",
     network: {
       website: "https://starkquanta.com",
@@ -6592,7 +6592,7 @@ export const allProjects: Array<Project> = [
     shortName: "Strike",
     description:
       "Strike is a DEX and launchpad on Starknet, built on Ekubo. Swap any token, provide liquidity, and launch a coin in one transaction with locked liquidity and a tax the creator can share between themselves, holders and the pool.",
-    tags: ["defi"],
+    tags: ["defi", "launchpad"],
     image: "strike.png",
     network: {
       website: "https://strikedex.fun",
@@ -6611,7 +6611,7 @@ export const allProjects: Array<Project> = [
     shortName: "STARKPad",
     description:
       "Token launchpad on Starknet. Launch a token in one transaction on a bonding curve that graduates into a full-range Ekubo pool with liquidity locked forever, trade at the best price across Starknet venues, and bridge in from other chains.",
-    tags: ["defi"],
+    tags: ["launchpad", "defi"],
     image: "starkpad.png",
     network: {
       website: "https://starkpad.fun",
@@ -6630,7 +6630,7 @@ export const allProjects: Array<Project> = [
     shortName: "QPad",
     description:
       "Token launchpad on Starknet. Each launch gets its own Ekubo pool with the whole supply locked as liquidity, trading fees can be shared with holders, and part of every trade is locked in a public burn vault.",
-    tags: ["defi"],
+    tags: ["launchpad", "defi"],
     image: "qpad.png",
     network: {
       website: "https://qlaunchpad.com",
@@ -6668,7 +6668,7 @@ export const allProjects: Array<Project> = [
     shortName: "Privacy Printer",
     description:
       "Privacy Printer is a Starknet trading terminal and token launchpad. Swap tokens with all trades routed through Ekubo, bridge in from other chains with NEAR Intents, discover and launch new tokens, and earn with referrals.",
-    tags: ["defi", "tools"],
+    tags: ["defi", "tools", "launchpad"],
     image: "privacyprinter.png",
     network: {
       website: "https://privacyprinter.fun",
@@ -6706,7 +6706,7 @@ export const allProjects: Array<Project> = [
     shortName: "POPULAR",
     description:
       "POPULAR is a memecoin launchpad on Starknet. Anyone launches a coin on a bonding curve priced in STRK, ETH, USDC or BTC; at graduation its liquidity moves to Ekubo. Trade any Starknet coin from one page, with limit orders, DCA, live charts, holders and alerts.",
-    tags: ["defi", "tools"],
+    tags: ["launchpad", "defi", "tools"],
     image: "popular.png",
     network: {
       website: "https://popularfi.xyz/starknet",
