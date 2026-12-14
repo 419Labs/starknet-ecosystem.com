@@ -67,6 +67,7 @@ const koTranslate: TranslateState = {
     gamefi: "게임",
     governance: "거버넌스",
     infrastructure: "인프라",
+    launchpad: "런치패드",
     mobile: "모바일",
     nft: "NFT",
     cefi: "CeFi",

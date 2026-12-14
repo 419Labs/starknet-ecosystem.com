@@ -67,6 +67,7 @@ const jaTranslate: TranslateState = {
     gamefi: "ゲーム",
     governance: "ガバナンス",
     infrastructure: "インフラ",
+    launchpad: "ローンチパッド",
     mobile: "モバイル",
     nft: "NFT",
     cefi: "CeFi",

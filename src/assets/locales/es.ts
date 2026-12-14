@@ -67,6 +67,7 @@ const esTranslate: TranslateState = {
     gamefi: "Gaming",
     governance: "Gobernanza",
     infrastructure: "Infraestructura",
+    launchpad: "Launchpad",
     mobile: "Móvil",
     nft: "NFT",
     cefi: "CeFi",
