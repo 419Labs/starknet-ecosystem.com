@@ -67,6 +67,7 @@ const zhTWTranslate: TranslateState = {
     gamefi: "Gaming",
     governance: "治理",
     infrastructure: "基礎設施",
+    launchpad: "發射台",
     mobile: "移動端",
     nft: "NFT",
     cefi: "CeFi",
