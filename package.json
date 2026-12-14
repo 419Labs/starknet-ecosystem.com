@@ -50,7 +50,7 @@
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.2.2",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "24.10.1",
+    "@types/node": "26.6.12",
     "@types/nprogress": "^0.2.3",
     "@types/react": "18.3.12",
     "eslint": "^9.39.1",
