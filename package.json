@@ -36,7 +36,7 @@
     "@fortawesome/react-fontawesome": "3.1.1",
     "@types/react-dom": "18.3.1",
     "@vercel/analytics": "2.0.1",
-    "@vercel/speed-insights": "1.2.0",
+    "@vercel/speed-insights": "2.1.1",
     "dayjs": "1.11.23",
     "framer-motion": "^15.0.0",
     "geist": "^1.10.0",
