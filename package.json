@@ -36,7 +36,7 @@
     "@fortawesome/react-fontawesome": "3.1.1",
     "@types/react-dom": "18.3.1",
     "@vercel/analytics": "2.0.1",
-    "@vercel/speed-insights": "1.2.0",
+    "@vercel/speed-insights": "2.1.1",
     "dayjs": "1.11.23",
     "framer-motion": "^15.0.0",
     "geist": "^1.10.0",
@@ -50,12 +50,12 @@
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.5.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "24.10.1",
+    "@types/node": "24.19.5",
     "@types/nprogress": "^0.2.3",
     "@types/react": "18.3.12",
     "eslint": "^9.39.1",
     "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "jest": "30.2.0",
     "knip": "^6.55.0",
@@ -63,6 +63,6 @@
     "postcss": "^8.5.8",
     "tailwindcss": "^4.3.5",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.48.1"
+    "typescript-eslint": "^8.75.0"
   }
 }
