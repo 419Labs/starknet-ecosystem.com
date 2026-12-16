@@ -9,3 +9,7 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      # Types must match the Node.js runtime (24); bump this manually with the runtime
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
