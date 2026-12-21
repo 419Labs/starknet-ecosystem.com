@@ -6758,4 +6758,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "d1b43b5a-1614-4ec5-b68e-8f60b7fb25ad",
+    name: "STARKPerps",
+    shortName: "STARKPerps",
+    description:
+      "The prop firm for perpetual trading on crypto, tokenized stocks and indexes. Live Binance, Kraken and Coinbase prices, up to 50x, no KYC, USDC deposits on Starknet.",
+    tags: ["defi"],
+    image: "starkperps.png",
+    network: {
+      website: "https://starkperps.xyz",
+      github: "",
+      twitter: "https://x.com/STARKPerps",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
