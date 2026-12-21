@@ -6758,4 +6758,24 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "261260ae-4b3a-4302-98dc-f887063de1ca",
+    name: "STARKStock",
+    shortName: "STARKStock",
+    description:
+      "Tokenized stocks on Starknet. $STARKSTOCK is the token of the STARKStock market and trades on STARKPad, paired with $STARKPAD.",
+    tags: ["defi"],
+    image: "starkstock.png",
+    network: {
+      website:
+        "https://starkpad.fun/launchpad/starknet/token/0x075d2df3538c96034ad4c9b15d6912da1f271fce4ba8c16292a7f642a809ba2a",
+      github: "",
+      twitter: "https://x.com/STARKPad_STRK",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/STARKPad_strknet",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
