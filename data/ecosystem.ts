@@ -6739,6 +6739,26 @@ export const allProjects: Array<Project> = [
     isTestnetLive: false,
   },
   {
+    id: "f7dcc50a-ff7f-425c-bd5f-95ecfcfbc127",
+    name: "ETP",
+    shortName: "ETP",
+    description:
+      "ETP (Every Trade Pays) is a social trading platform on Starknet. Every trade appears in a public feed as a post, with how it has gone since. Follow traders, get an alert when they buy, reply to their trades, and buy the same coin in one tap, which pays the trader who posted it.",
+    tags: ["launchpad", "social", "defi"],
+    image: "etp.png",
+    network: {
+      website: "https://etpay.fun",
+      github: "",
+      twitter: "https://x.com/everytradepays",
+      twitterBanner: "/logos/etp-banner.jpg",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
+  {
     id: "5f400438-8e13-4ae6-9547-ee7295115d6d",
     name: "Nullpools",
     shortName: "Nullpools",
