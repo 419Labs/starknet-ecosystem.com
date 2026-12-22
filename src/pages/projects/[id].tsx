@@ -1,5 +1,15 @@
-import { Box, Flex, Grid, HStack, SimpleGrid, Text, VStack } from "@chakra-ui/layout";
-import { Icon, Image, Link as ChakraLink } from "@chakra-ui/react";
+import {
+  Box,
+  Flex,
+  Grid,
+  HStack,
+  SimpleGrid,
+  Text,
+  VStack,
+  Icon,
+  Image,
+  Link as ChakraLink,
+} from "@chakra-ui/react";
 import { faArrowLeft, faGlobe, faUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 import { faXTwitter, faDiscord, faGithub, faTelegram } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";

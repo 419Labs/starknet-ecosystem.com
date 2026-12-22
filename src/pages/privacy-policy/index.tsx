@@ -1,4 +1,4 @@
-import { Box, Flex, Link, Text, VStack } from "@chakra-ui/layout";
+import { Box, Flex, Link, Text, VStack } from "@chakra-ui/react";
 import Head from "next/head";
 import type { FC } from "react";
 

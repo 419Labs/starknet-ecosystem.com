@@ -1,5 +1,19 @@
-import { Box, Flex, HStack, Text } from "@chakra-ui/layout";
-import { Button, Hide, Icon, IconButton, Show, Menu, MenuButton, MenuList, MenuItem, Link as ChakraLink } from "@chakra-ui/react";
+import {
+  Box,
+  Flex,
+  HStack,
+  Text,
+  Button,
+  Hide,
+  Icon,
+  IconButton,
+  Show,
+  Menu,
+  MenuButton,
+  MenuList,
+  MenuItem,
+  Link as ChakraLink,
+} from "@chakra-ui/react";
 import { faBars, faArrowRight, faChevronDown, faGlobe } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Image from "next/image";

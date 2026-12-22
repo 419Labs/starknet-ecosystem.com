@@ -1,6 +1,4 @@
-import { Box, Flex } from "@chakra-ui/layout";
-import { IconButton, useToast } from "@chakra-ui/react";
-import type { RenderProps } from "@chakra-ui/toast/dist/toast.types";
+import { Box, Flex, IconButton, useToast } from "@chakra-ui/react";
 import { faChevronUp } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import type { ReactNode } from "react";
@@ -65,7 +63,7 @@ function Layout({ children }: LayoutProps) {
         marginBottom: "8px",
       },
       isClosable: true,
-      render({ onClose }: RenderProps): React.ReactNode {
+      render({ onClose }): React.ReactNode {
         const onAccept = () => {
           onClose();
           localStorage.setItem(id, "true");

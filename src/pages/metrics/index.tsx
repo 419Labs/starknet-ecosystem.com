@@ -1,5 +1,4 @@
-import { Box, Flex, Grid, HStack, Text, VStack } from "@chakra-ui/layout";
-import { Icon, Link as ChakraLink } from "@chakra-ui/react";
+import { Box, Flex, Grid, HStack, Text, VStack, Icon, Link as ChakraLink } from "@chakra-ui/react";
 import Head from "next/head";
 import {
   faChartLine,

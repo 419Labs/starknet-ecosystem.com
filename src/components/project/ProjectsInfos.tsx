@@ -1,4 +1,4 @@
-import { Flex, HStack, Text } from "@chakra-ui/layout";
+import { Flex, HStack, Text } from "@chakra-ui/react";
 import type { FC } from "react";
 
 import type { Project } from "../../../data/ecosystem";

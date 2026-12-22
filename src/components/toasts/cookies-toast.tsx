@@ -1,6 +1,4 @@
-import type { FlexProps } from "@chakra-ui/layout";
-import { Flex, HStack, Link } from "@chakra-ui/layout";
-import { Button, Icon, Text } from "@chakra-ui/react";
+import { type FlexProps, Flex, HStack, Link, Button, Icon, Text } from "@chakra-ui/react";
 import { faCookieBite } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import type { FC } from "react";

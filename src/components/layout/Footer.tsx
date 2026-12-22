@@ -1,5 +1,4 @@
-import { Box, Flex, HStack, SimpleGrid, Text, VStack } from "@chakra-ui/layout";
-import { Icon } from "@chakra-ui/react";
+import { Box, Flex, HStack, SimpleGrid, Text, VStack, Icon } from "@chakra-ui/react";
 import { faGithub, faTelegram, faXTwitter } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Image from "next/image";
