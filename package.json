@@ -60,7 +60,7 @@
     "jest": "30.5.2",
     "knip": "^6.55.0",
     "next-sitemap": "^4.2.3",
-    "postcss": "^8.5.8",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.75.0"
