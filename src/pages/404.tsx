@@ -1,5 +1,4 @@
-import { Text, VStack } from "@chakra-ui/layout";
-import { Button } from "@chakra-ui/react";
+import { Text, VStack, Button } from "@chakra-ui/react";
 import Head from "next/head";
 
 import Link from "../components/layout/Link";

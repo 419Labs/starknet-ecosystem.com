@@ -1,4 +1,4 @@
-import { Flex, Text } from "@chakra-ui/layout";
+import { Flex, Text } from "@chakra-ui/react";
 import type { FC } from "react";
 
 interface Props {

@@ -1,5 +1,4 @@
-import type { LinkProps } from "@chakra-ui/layout";
-import { Box, Link as ChakraLink } from "@chakra-ui/layout";
+import { type LinkProps, Box, Link as ChakraLink } from "@chakra-ui/react";
 import NextLink from "next/link";
 
 interface Props extends LinkProps {

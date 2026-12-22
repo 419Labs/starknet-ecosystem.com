@@ -5,8 +5,6 @@ import {
   HStack,
   Text,
   VStack,
-} from "@chakra-ui/layout";
-import {
   Button,
   Icon,
   Input,

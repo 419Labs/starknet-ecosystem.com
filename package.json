@@ -23,9 +23,7 @@
     "knip": "knip"
   },
   "dependencies": {
-    "@chakra-ui/color-mode": "2.2.0",
-    "@chakra-ui/layout": "2.3.1",
-    "@chakra-ui/react": "2.8.2",
+    "@chakra-ui/react": "2.10.10",
     "@emotion/cache": "11.14.0",
     "@emotion/react": "11.14.0",
     "@emotion/server": "11.11.0",
@@ -48,7 +46,7 @@
     "swr": "^2.4.1"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.5.1",
+    "@next/eslint-plugin-next": "^16.5.3",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "24.19.5",
     "@types/nprogress": "^0.2.3",
@@ -60,9 +58,9 @@
     "jest": "30.5.2",
     "knip": "^6.55.0",
     "next-sitemap": "^4.2.3",
-    "postcss": "^8.5.8",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "typescript-eslint": "^8.75.0"
   }
 }
