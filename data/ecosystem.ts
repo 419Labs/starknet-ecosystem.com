@@ -6758,4 +6758,24 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+
+  {
+    id: "a4c18f2e-7d63-4b91-9e52-6f08d3c2a741",
+    name: "KuboFun",
+    shortName: "KuboFun",
+    description:
+      "Starknet-native decentralized exchange and token launchpad powered by Ekubo. Swap tokens, create launches, and discover markets on Starknet.",
+    tags: ["defi", "launchpad"],
+    image: "kubofun.svg",
+    network: {
+      website: "https://kubo-fun.vercel.app/",
+      github: "https://github.com/vukagba/KUBO.FUN",
+      twitter: "https://x.com/vukagba",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
