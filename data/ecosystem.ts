@@ -6770,7 +6770,7 @@ export const allProjects: Array<Project> = [
     network: {
       website: "https://kubo-fun.vercel.app/",
       github: "https://github.com/vukagba/KUBO.FUN",
-      twitter: "https://x.com/vukagba",
+      twitter: "",
       medium: "",
       discord: "",
       telegram: "",
