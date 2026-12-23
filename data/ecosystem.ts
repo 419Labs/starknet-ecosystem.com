@@ -6766,7 +6766,7 @@ export const allProjects: Array<Project> = [
     description:
       "Starknet-native decentralized exchange and token launchpad powered by Ekubo. Swap tokens, create launches, and discover markets on Starknet.",
     tags: ["defi", "launchpad"],
-    image: "kubofun.svg",
+    image: "image_eb55d540.jpg",
     network: {
       website: "https://kubo-fun.vercel.app/",
       github: "https://github.com/vukagba/KUBO.FUN",
