@@ -6796,4 +6796,23 @@ export const allProjects: Array<Project> = [
     isLive: false,
     isTestnetLive: true,
   },
+  {
+    id: "5f400438-8e13-4ae6-9547-ee7295115d6d",
+    name: "Nullpools",
+    shortName: "Nullpools",
+    description:
+      "Shadow swap pools with post-quantum accounts. Trade and provide liquidity from an ML-DSA account in one shared vault, executed by permissionless relayers. Starknet carries a public ledger for signed orders and is the middle hop of the private route.",
+    tags: ["defi", "privacy"],
+    image: "nullpools.png",
+    network: {
+      website: "https://nullpools.com",
+      github: "https://github.com/nullpoolscom",
+      twitter: "https://x.com/nullpoolsdotcom",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
