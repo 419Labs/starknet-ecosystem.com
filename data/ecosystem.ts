@@ -6763,7 +6763,7 @@ export const allProjects: Array<Project> = [
     name: "Veil",
     shortName: "Veil",
     description:
-      "Fixed rates on STRK. Veil splits Endur's xSTRK into principal tokens (PT) and yield tokens (YT). Buy PT to lock a STRK rate until a set date, or hold YT to take only the yield. Use it from your own wallet, or from a STRK20 shadow account that is not linked to it on-chain. On Sepolia testnet, not audited.",
+      "Fixed rates on STRK. Veil splits Endur's xSTRK into principal tokens (PT) and yield tokens (YT). Buy PT to lock a STRK rate until a set date, or hold YT to take only the yield. Use it from your own wallet, or from a STRK20 shadow account that is not linked to it on-chain. On Sepolia testnet.",
     tags: ["defi", "privacy"],
     image: "veil.jpeg",
     network: {
