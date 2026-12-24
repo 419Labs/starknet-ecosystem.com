@@ -6777,4 +6777,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: true,
   },
+  {
+    id: "f1371b36-d628-4bc2-a72f-2d2b318c7b1e",
+    name: "Veil",
+    shortName: "Veil",
+    description:
+      "Fixed rates on STRK. Veil splits Endur's xSTRK into principal tokens (PT) and yield tokens (YT). Buy PT to lock a STRK rate until a set date, or hold YT to take only the yield. Use it from your own wallet, or from a STRK20 shadow account that is not linked to it on-chain. On Sepolia testnet.",
+    tags: ["defi", "privacy"],
+    image: "veil.jpeg",
+    network: {
+      website: "https://awetoby.asgaya.org/veil/",
+      github: "https://github.com/thereal-awetoby/veil",
+      twitter: "https://x.com/veilonstark",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/Davidtobyawe",
+    },
+    isLive: false,
+    isTestnetLive: true,
+  },
 ];
