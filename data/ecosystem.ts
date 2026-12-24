@@ -6788,7 +6788,7 @@ export const allProjects: Array<Project> = [
     network: {
       website: "https://awetoby.asgaya.org/veil/",
       github: "https://github.com/thereal-awetoby/veil",
-      twitter: "https://x.com/veilonstark",
+      twitter: "https://x.com/veilonstarknet_",
       medium: "",
       discord: "",
       telegram: "https://t.me/Davidtobyawe",
