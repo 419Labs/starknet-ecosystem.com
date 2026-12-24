@@ -6758,4 +6758,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "852d08ea-2f58-44da-8d97-1b6590e63d6f",
+    name: "node101",
+    shortName: "node101",
+    description:
+      "Starknet validator and RPC provider. node101 serves Starknet JSON-RPC over HTTPS and WebSocket, including the trace API, on single-network plans or dedicated nodes, for wallets, exchanges and teams building with Cairo.",
+    tags: ["infrastructure"],
+    image: "node101.png",
+    network: {
+      website: "https://node101.io/en/rpc/starknet",
+      github: "https://github.com/node101-io",
+      twitter: "https://x.com/node_101",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/node101",
+    },
+    isLive: true,
+    isTestnetLive: true,
+  },
 ];
