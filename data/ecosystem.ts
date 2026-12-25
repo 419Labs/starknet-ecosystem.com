@@ -6815,4 +6815,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "d1a6e5f4-7b2c-4e91-9a63-8c5f0d2b7e41",
+    name: "KuboFun",
+    shortName: "KuboFun",
+    description:
+      "KuboFun is a Starknet token launchpad and trading platform built on Ekubo. Create tokens and trade Starknet assets through Ekubo-powered liquidity pools, with on-chain liquidity and market data.",
+    tags: ["defi", "launchpad"],
+    image: "kubofun.png",
+    network: {
+      website: "https://kubo-fun.vercel.app/",
+      github: "https://github.com/vukagba/KUBO.FUN",
+      twitter: "",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
