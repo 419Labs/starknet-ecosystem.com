@@ -6829,7 +6829,7 @@ export const allProjects: Array<Project> = [
       twitter: "https://x.com/kubofun_app",
       medium: "",
       discord: "",
-      telegram: "",
+      telegram: "https://t.me/KuboFun",
     },
     isLive: true,
     isTestnetLive: false,
