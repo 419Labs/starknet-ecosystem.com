@@ -6834,4 +6834,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "e8fd0e58-59d4-4450-9f5a-8a6185d55a1f",
+    name: "TgBuyBot",
+    shortName: "TgBuyBot",
+    description:
+      "Free Telegram buy bot and Starknet launch intel: buy alerts, /bundle, /holders and /radar, token cards, raids and contests. No wallet needed.",
+    tags: ["tools"],
+    image: "tgbuybot.png",
+    network: {
+      website: "https://tgbuybot.xyz/",
+      github: "",
+      twitter: "https://x.com/TgBuyBot",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/AlfTgBuyBot",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
