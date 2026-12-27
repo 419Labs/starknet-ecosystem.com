@@ -6834,4 +6834,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "53899984-cf0d-482b-a928-63afe562ba8f",
+    name: "AceChange",
+    shortName: "AceChange",
+    description:
+      "AceChange is a web service for swapping one cryptocurrency for another, from wallet to wallet. STRK on Starknet works in both directions. Swaps are anonymous: no KYC, no account and no ID.",
+    tags: ["defi"],
+    image: "acechange.png",
+    network: {
+      website: "https://www.acechange.io/swap-crypto/",
+      github: "https://github.com/cryptotrust1/ai-agent-crypto-payments",
+      twitter: "https://x.com/Ace__Change",
+      medium: "",
+      discord: "",
+      telegram: "https://t.me/AceChange_USDT_NON_KYC",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
