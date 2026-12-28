@@ -31,7 +31,7 @@
     "@fortawesome/fontawesome-svg-core": "7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "@fortawesome/react-fontawesome": "3.1.1",
+    "@fortawesome/react-fontawesome": "3.5.0",
     "@types/react-dom": "18.3.1",
     "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "2.1.1",
@@ -39,7 +39,7 @@
     "framer-motion": "^15.0.3",
     "geist": "^1.10.0",
     "jest-environment-jsdom": "30.5.2",
-    "next": "16.1.6",
+    "next": "16.5.3",
     "nprogress": "^0.2.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
@@ -48,6 +48,7 @@
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.5.3",
     "@tailwindcss/postcss": "^4.3.5",
+    "@types/jest": "^30.0.0",
     "@types/node": "24.19.5",
     "@types/nprogress": "^0.2.3",
     "@types/react": "18.3.12",
@@ -56,11 +57,11 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "jest": "30.5.2",
-    "knip": "^6.55.0",
+    "knip": "^6.58.0",
     "next-sitemap": "^4.2.3",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.77.0"
   }
 }

@@ -1,4 +1,4 @@
-import type { Project } from "../../data/ecosystem";
+import type { Project, SocialMetrics } from "../../data/ecosystem";
 
 import {
   findProjectById,
@@ -24,6 +24,14 @@ const makeProject = (overrides: Partial<Project> = {}): Project => ({
   isLive: true,
   isTestnetLive: false,
   ...overrides,
+});
+
+const makeSocialMetrics = (twitterFollower: number): SocialMetrics => ({
+  date: 0,
+  socialActivity: 0,
+  tweetWithStarknet: 0,
+  twitterCount: 0,
+  twitterFollower,
 });
 
 describe("Project service", () => {
@@ -110,11 +118,11 @@ describe("Project service", () => {
       const projects = [
         makeProject({
           name: "Low",
-          socialMetrics: { twitterFollower: 100 },
+          socialMetrics: makeSocialMetrics(100),
         }),
         makeProject({
           name: "High",
-          socialMetrics: { twitterFollower: 5000 },
+          socialMetrics: makeSocialMetrics(5000),
         }),
       ];
       const sorted = sortBy([...projects], ProjectSorting.TWITTER);
