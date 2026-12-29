@@ -6853,4 +6853,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "1efe08ab-e345-4143-a4f8-611b22f7db82",
+    name: "AdValorem",
+    shortName: "AdValorem",
+    description:
+      "Starknet Mainnet validator (2.00% flat fee, 100% uptime) with 5 live delegation pools (STRK, WBTC, tBTC, LBTC, SolvBTC), live delegator analytics, BTCFi yield desk, AgentNet MCP, and Civic RWA Vault.",
+    tags: ["infrastructure", "defi"],
+    image: "advalorem.png",
+    network: {
+      website: "https://starknet.advalorem.io/ops/",
+      github: "https://github.com/ValoremFoundation/advalorem-starknet-civic",
+      twitter: "",
+      medium: "",
+      discord: "https://discord.gg/8AYXu7YTsz",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: true,
+  },
 ];
