@@ -6824,9 +6824,9 @@ export const allProjects: Array<Project> = [
     tags: ["defi", "launchpad"],
     image: "kubofun.png",
     network: {
-      website: "https://kubo-fun.vercel.app/",
+      website: "https://kubofun.app/",
       github: "https://github.com/vukagba/KUBO.FUN",
-      twitter: "https://x.com/kubofun_app",
+      twitter: "https://x.com/Kubofun_app",
       medium: "",
       discord: "",
       telegram: "https://t.me/KuboFun",
