@@ -6853,4 +6853,23 @@ export const allProjects: Array<Project> = [
     isLive: true,
     isTestnetLive: false,
   },
+  {
+    id: "add797ca-dddd-4a38-b5c4-6f571c60e390",
+    name: "Starknet Invoice Check",
+    shortName: "Invoice Check",
+    description:
+      "A read-only browser tool and CLI for checking one native USDC payment on Starknet mainnet against an invoice. No wallet required.",
+    tags: ["payments", "tools"],
+    image: "starknet-invoice-check.png",
+    network: {
+      website: "https://cloudtrain16.github.io/starknet-invoice-check/",
+      github: "https://github.com/cloudtrain16/starknet-invoice-check",
+      twitter: "",
+      medium: "",
+      discord: "",
+      telegram: "",
+    },
+    isLive: true,
+    isTestnetLive: false,
+  },
 ];
